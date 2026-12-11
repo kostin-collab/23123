@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Грозоотметчик Попова</title>
+
+    <link rel="stylesheet" href="style.css">
+
+
+</head>
+
+<body>
+
+
+    <header>
+        <div class="logo">ГРОЗООТМЕТЧИК ПОПОВА</div>
+
+        <nav>
+            <button class="nav-button active" data-page="home">Главная</button>
+            <button class="nav-button" data-page="device">Устройство</button>
+            <button class="nav-button" data-page="video">3D-модель</button>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="home" class="page">
+
+            <div class="hero">
+                <div class="hero-text" data-aos="fade-up">
+                    <p class="subtitle">ИСТОРИЯ РАДИОТЕХНИКИ</p>
+
+                    <h1>Грозоотметчик<br>Александра Попова</h1>
+
+                    <p>
+                        Прибор, который помогал обнаруживать приближение
+                        грозы и стал важной вехой в развитии радиосвязи.
+                    </p>
+
+                    <button class="main-button" data-go="device">
+                        Узнать об устройстве
+                    </button>
+                </div>
+
+                <div class="image-placeholder" data-aos="fade-left">
+                    <img src="img/popov-device.jpg" alt="Грозоотметчик">
+                </div>
+            </div>
+
+            <div class="history">
+                <h2>Как работал прибор</h2>
+
+                <p class="section-description">
+                    Работа грозоотметчика состояла из нескольких этапов.
+                </p>
+
+                <div class="cards">
+
+                    <div class="card" data-aos="fade-up">
+                        <span>01 / ПРИЁМ</span>
+                        <h3>Антенна</h3>
+                        <p>
+                            Принимала электромагнитные колебания,
+                            возникающие при атмосферных разрядах.
+                        </p>
+                    </div>
+
+                    <div class="card" data-aos="fade-up">
+                        <span>02 / РЕАКЦИЯ</span>
+                        <h3>Когерер</h3>
+                        <p>
+                            Реагировал на радиоволны и изменял
+                            электрическую проводимость.
+                        </p>
+                    </div>
+
+                    <div class="card" data-aos="fade-up">
+                        <span>03 / СИГНАЛ</span>
+                        <h3>Звонок</h3>
+                        <p>
+                            Электрическая цепь включала звонок,
+                            который подавал звуковой сигнал.
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+
+        </section>
+
+
+        <section id="device" class="page" hidden>
+
+            <div class="page-heading">
+                <p class="subtitle">КОНСТРУКЦИЯ ПРИБОРА</p>
+                <h1>Устройство грозоотметчика</h1>
+
+                <p>
+                    Прибор состоял из нескольких основных элементов,
+                    которые работали вместе.
+                </p>
+            </div>
+
+            <div class="parts">
+
+                <div class="part-card">
+                    <div class="image-placeholder small">
+                        <img src="img/antenna.jpg" alt="Антенна">
+                    </div>
+                    <h3>Антенна</h3>
+                    <p>Принимала электромагнитные колебания.</p>
+                </div>
+
+                <div class="part-card">
+                    <div class="image-placeholder small">
+                        <img src="img/kogerer.jpg" alt="Когерер">
+                    </div>
+                    <h3>Когерер</h3>
+                    <p>Реагировал на радиоволны и менял проводимость.</p>
+                </div>
+
+                <div class="part-card">
+                    <div class="image-placeholder small">
+                        <img src="img/rele.jpg" alt="Реле">
+                    </div>
+                    <h3>Реле</h3>
+                    <p>Замыкало электрическую цепь.</p>
+                </div>
+
+                <div class="part-card">
+                    <div class="image-placeholder small">
+                        <img src="img/zvonok.jpg" alt="Звонок">
+                    </div>
+                    <h3>Звонок</h3>
+                    <p>Подаёт звуковой сигнал.</p>
+                </div>
+
+            </div>
+
+
+
+            <h2>Элементы и их назначение</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Элемент</th>
+                        <th>Назначение</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>Антенна</td>
+                        <td>Приём радиоволн</td>
+                    </tr>
+
+                    <tr>
+                        <td>Когерер</td>
+                        <td>Изменение проводимости</td>
+                    </tr>
+
+                    <tr>
+                        <td>Реле</td>
+                        <td>Замыкание электрической цепи</td>
+                    </tr>
+
+                    <tr>
+                        <td>Звонок</td>
+                        <td>Звуковое оповещение</td>
+                    </tr>
+                </tbody>
+            </table>
+
+
+
+            <h2>Принцип работы</h2>
+
+            <ol class="steps">
+                <li>Антенна принимает электромагнитные колебания.</li>
+                <li>Когерер реагирует на поступивший сигнал.</li>
+                <li>Реле замыкает электрическую цепь.</li>
+                <li>Звонок подаёт звуковой сигнал.</li>
+            </ol>
+
+
+
+            <h2>Звуковая имитация звонка</h2>
+
+            <div class="media-block">
+                <audio controls>
+                    <source src="audio/signal.wav" type="audio/wav">
+                    Ваш браузер не поддерживает аудио.
+                </audio>
+            </div>
+
+
+            <h2>Проверь свои знания</h2>
+
+            <div class="quiz">
+                <p>Какой элемент принимал электромагнитные колебания?</p>
+
+                <button class="answer" data-correct="false">Когерер</button>
+                <button class="answer" data-correct="true">Антенна</button>
+                <button class="answer" data-correct="false">Звонок</button>
+
+                <p id="quiz-result"></p>
+            </div>
+
+
+
+            <h2>Обратная связь</h2>
+
+            <form id="feedback-form">
+
+                <label for="name">Ваше имя</label>
+                <input type="text" id="name" placeholder="Введите имя" required>
+
+                <label for="email">Электронная почта</label>
+                <input type="email" id="email" placeholder="Введите почту" required>
+
+                <label for="topic">Тема сообщения</label>
+                <select id="topic" required>
+                    <option value="">Выберите тему</option>
+                    <option value="Вопрос">Вопрос</option>
+                    <option value="Отзыв">Отзыв</option>
+                    <option value="Предложение">Предложение</option>
+                </select>
+
+                <label for="message">Сообщение</label>
+                <textarea id="message" placeholder="Введите сообщение" required></textarea>
+
+                <button type="submit" class="main-button">
+                    Отправить
+                </button>
+
+                <p id="form-result"></p>
+
+            </form>
+
+        </section>
+
+
+        <section id="video" class="page" hidden>
+
+            <div class="page-heading">
+                <p class="subtitle">ТРЁХМЕРНОЕ МОДЕЛИРОВАНИЕ</p>
+
+                <h1>Грозоотметчик в 3D</h1>
+
+                <p>
+                    Трёхмерная модель прибора, созданная
+                    в программе Blender.
+                </p>
+            </div>
+
+            <div class="video-container">
+                <video controls>
+                    <source src="0001-0370.mkv">
+                    Ваш браузер не поддерживает видео.
+                </video>
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
